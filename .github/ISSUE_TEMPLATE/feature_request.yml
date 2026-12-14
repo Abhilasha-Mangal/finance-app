@@ -1,0 +1,49 @@
+name: Feature request
+description: Request an enhancement to the finance dashboard
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: request
+    attributes:
+      label: Business request
+      description: What do you want, and why?
+      placeholder: Users should be able to enter a ticker and see an additional graph for that company.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected behavior
+      description: One bullet per observable behavior.
+      placeholder: |
+        - the user can enter or select a ticker symbol
+        - a new graph appears for the selected company
+        - the existing dashboards remain visible
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Testable conditions that make this issue done.
+      placeholder: |
+        - shows a loading state while data is retrieved
+        - shows an error state for invalid symbols
+        - tests cover the new behavior
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      multiple: true
+      options:
+        - UI components (src/components)
+        - State / hooks (src/hooks)
+        - Data service (src/services)
+        - Domain metrics (src/domain)
+        - Proxy server (server/)
+        - CI / GitHub workflow
+    validations:
+      required: false

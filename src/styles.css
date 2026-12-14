@@ -1,0 +1,29 @@
+:root {
+  font-family: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color: #161616;
+  background: #f4f4f4;
+}
+body { margin: 0; }
+.shell { max-width: 1100px; margin: 0 auto; padding: 24px 16px 48px; }
+.shell-header h1 { margin: 0 0 4px; }
+.muted { color: #6f6f6f; font-size: 0.875rem; margin: 0; }
+.summary-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin: 16px 0; }
+.card { background: #fff; border: 1px solid #e0e0e0; padding: 16px; margin-bottom: 16px; }
+.summary-row .card { margin-bottom: 0; }
+.card-primary { border-top: 3px solid #0f62fe; }
+.card h2, .card h3 { margin: 0 0 8px; font-size: 1rem; }
+.price { font-size: 1.5rem; margin: 4px 0; }
+.delta { margin: 0; font-weight: 600; }
+.up { color: #198038; }
+.down { color: #da1e28; }
+.tabs { display: flex; gap: 4px; margin: 16px 0 12px; }
+.tab { padding: 8px 16px; border: 1px solid #c6c6c6; background: #fff; cursor: pointer; font: inherit; }
+.tab-active { background: #0f62fe; color: #fff; border-color: #0f62fe; }
+.error-state { background: #fff1f1; border-left: 3px solid #da1e28; padding: 8px 12px; margin: 8px 0; }
+.loading-state { padding: 24px; text-align: center; color: #6f6f6f; }
+.badges { display: flex; gap: 8px; margin-bottom: 8px; }
+.badge { font-size: 0.75rem; padding: 2px 8px; border-radius: 10px; }
+.badge-stale { background: #fcf4d6; color: #684e00; }
+.badge-info { background: #edf5ff; color: #0043ce; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #e0e0e0; }
